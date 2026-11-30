@@ -35,6 +35,19 @@
 
 > **Independent Project Notice:** BraveOS is an independent third-party open-source extension built on Chromium Manifest V3 APIs. It is not affiliated with, endorsed by, or an official product of Brave Software, Inc.
 
+<div align="center">
+  <a href="https://github.com/Sarthakfullstack/BraveOS/releases/download/v1.0.0/braveos-launch.mp4">
+    <img src="https://github.com/Sarthakfullstack/BraveOS/releases/download/v1.0.0/braveos-demo.gif" alt="BraveOS v1.0.0 Launch Preview" width="820" />
+  </a>
+  <p>
+    <sub>
+      <a href="https://github.com/Sarthakfullstack/BraveOS/releases/download/v1.0.0/braveos-launch.mp4">Watch 1080p Launch Film with Audio (.mp4)</a> ·
+      <a href="https://github.com/Sarthakfullstack/BraveOS/releases/download/v1.0.0/braveos-shorts.mp4">Vertical Shorts Cut (1080×1920 .mp4)</a> ·
+      <a href="https://github.com/Sarthakfullstack/BraveOS/releases/tag/v1.0.0">Download v1.0.0 Extension (.zip)</a>
+    </sub>
+  </p>
+</div>
+
 ---
 
 ## Philosophy: Minimalism Without Limitations
