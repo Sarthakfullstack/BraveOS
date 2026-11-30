@@ -16,6 +16,9 @@
     <a href="./LICENSE">
       <img src="https://img.shields.io/badge/license-MIT-151515?style=flat" alt="MIT License" />
     </a>
+    <a href="https://buymeachai.ezee.li/Sarthakbroke">
+      <img src="https://img.shields.io/badge/Buy%20Me%20a%20Chai-support-151515?style=flat" alt="Buy Me a Chai" />
+    </a>
   </p>
 
   <p>
@@ -223,10 +226,15 @@ BraveOS is **100% free and open source** under the [MIT License](./LICENSE)—wi
 
 If BraveOS improves your daily workflow and you'd like to support future updates:
 
-<!-- Add your Buy Me a Chai badge/link here once created -->
-- **Donate:** **Buy Me a Chai** *(donation page link coming soon)*
+- **Donate:** [Buy Me a Chai](https://buymeachai.ezee.li/Sarthakbroke) — support independent open-source development
 - **Star the repo:** Clicking ⭐ helps more privacy-focused browser users discover BraveOS.
 - **Contribute:** Bug reports, CSS preset fixes, and pull requests are welcome!
+
+<p>
+  <a href="https://buymeachai.ezee.li/Sarthakbroke">
+    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Chai-Support%20BraveOS-151515?style=for-the-badge" alt="Buy Me a Chai" />
+  </a>
+</p>
 
 ---
 
