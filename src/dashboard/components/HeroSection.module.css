@@ -1,0 +1,58 @@
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-8) 0 var(--space-8);
+}
+
+.greeting {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  letter-spacing: -0.01em;
+  margin-bottom: var(--space-2);
+}
+
+.clockBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: var(--space-6);
+}
+
+.clock {
+  font-family: var(--font-display);
+  font-size: clamp(52px, 7vw, 76px);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-pure);
+}
+
+.seconds {
+  font-size: 0.42em;
+  color: var(--text-muted);
+  margin-left: 4px;
+}
+
+.meridiem {
+  font-size: 0.24em;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary);
+  margin-left: 10px;
+  vertical-align: super;
+}
+
+.date {
+  margin-top: var(--space-2);
+  font-size: 13.5px;
+  color: var(--text-muted);
+  letter-spacing: 0.01em;
+}
+
+.searchSlot {
+  width: 100%;
+}

@@ -1,0 +1,114 @@
+/* ============================================================================
+ * BraveOS Design Tokens — Premium Monochrome
+ * Dark mode is the initial default. Light mode activates via [data-theme="light"].
+ * ========================================================================== */
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Surface & Canvas */
+  --bg-void: #080808;
+  --bg-surface: #151515;
+  --bg-elevated: #1d1d1d;
+  --bg-hover: #242424;
+  --bg-active: #2c2c2c;
+  --bg-scrim: rgba(8, 8, 8, 0.78);
+
+  /* Borders */
+  --border-subtle: #292929;
+  --border-strong: #3f3f3f;
+  --border-focus: #f0f0f0;
+
+  /* Typography */
+  --text-muted: #777777;
+  --text-secondary: #bdbdbd;
+  --text-primary: #f0f0f0;
+  --text-pure: #ffffff;
+
+  /* Interactive Fill */
+  --accent-fill: #f0f0f0;
+  --accent-fill-hover: #ffffff;
+  --accent-ink: #080808;
+
+  /* Semantic Status (Monochrome-aligned with subtle contrast) */
+  --status-ok: #d4d4d4;
+  --status-warn: #a3a3a3;
+  --status-danger: #e57373;
+  --status-danger-bg: rgba(229, 115, 115, 0.12);
+  --status-danger-border: rgba(229, 115, 115, 0.35);
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.32);
+  --shadow-overlay: 0 20px 56px rgba(0, 0, 0, 0.65);
+
+  /* Font Stacks (Zero remote font requests) */
+  --font-sans: 'Inter', 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-display: 'Geist', 'Segoe UI Variable Display', 'Inter', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'Geist Mono', 'Cascadia Code', 'JetBrains Mono', 'Consolas', ui-monospace, monospace;
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Motion */
+  --duration-fast: 140ms;
+  --duration-normal: 180ms;
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Z-Index Layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-dropdown: 40;
+  --z-modal: 60;
+  --z-palette: 80;
+  --z-toast: 100;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg-void: #f5f5f4;
+  --bg-surface: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-hover: #efefed;
+  --bg-active: #e5e5e2;
+  --bg-scrim: rgba(20, 20, 19, 0.36);
+
+  --border-subtle: #e2e2df;
+  --border-strong: #c4c4bf;
+  --border-focus: #141413;
+
+  --text-muted: #70706c;
+  --text-secondary: #4a4a47;
+  --text-primary: #141413;
+  --text-pure: #000000;
+
+  --accent-fill: #141413;
+  --accent-fill-hover: #000000;
+  --accent-ink: #ffffff;
+
+  --status-ok: #2d2d2b;
+  --status-warn: #5c5c58;
+  --status-danger: #b91c1c;
+  --status-danger-bg: rgba(185, 28, 28, 0.08);
+  --status-danger-border: rgba(185, 28, 28, 0.28);
+
+  --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.06);
+  --shadow-overlay: 0 20px 56px rgba(0, 0, 0, 0.16);
+}
