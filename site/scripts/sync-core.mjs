@@ -35,6 +35,14 @@ export type WebsitePresetId = 'youtube-clean' | 'github-compact' | 'reddit-compa
 
 function syncPermissions() {
   const manifestPath = path.join(repoRoot, '.output/chrome-mv3/manifest.json');
+  const dst = path.join(siteRoot, 'src/data/permissions.json');
+  if (!fs.existsSync(manifestPath)) {
+    if (fs.existsSync(dst)) {
+      console.log('manifest.json not built locally; keeping committed src/data/permissions.json.');
+      return;
+    }
+    throw new Error(`Missing both ${manifestPath} and fallback ${dst}`);
+  }
   const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
 
   const permissionDocs = {
@@ -103,7 +111,6 @@ function syncPermissions() {
     },
   ];
 
-  const dst = path.join(siteRoot, 'src/data/permissions.json');
   ensureDir(path.dirname(dst));
   fs.writeFileSync(
     dst,
