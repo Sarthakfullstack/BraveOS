@@ -9,6 +9,9 @@
   </p>
 
   <p>
+    <a href="https://braveos.pages.dev">
+      <img src="https://img.shields.io/badge/website-braveos.pages.dev-151515?style=flat" alt="Live Website" />
+    </a>
     <img src="https://img.shields.io/badge/version-1.0.0-151515?style=flat" alt="Version 1.0.0" />
     <img src="https://img.shields.io/badge/manifest-v3-151515?style=flat" alt="Manifest V3" />
     <img src="https://img.shields.io/badge/tests-47%20passing-151515?style=flat" alt="47 Tests Passing" />
@@ -22,6 +25,7 @@
   </p>
 
   <p>
+    <a href="https://braveos.pages.dev"><strong>Website</strong></a> ·
     <a href="#features">Features</a> ·
     <a href="#privacy--permissions">Privacy &amp; Permissions</a> ·
     <a href="#installation-load-unpacked">Installation</a> ·
