@@ -1,0 +1,24 @@
+{
+  "name": "braveos-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-core.mjs",
+    "dev": "node scripts/sync-core.mjs && astro dev",
+    "build": "node scripts/sync-core.mjs && astro build",
+    "preview": "astro preview",
+    "check": "astro check && tsc --noEmit"
+  },
+  "dependencies": {
+    "@astrojs/preact": "^4.1.0",
+    "@fontsource/ibm-plex-sans": "^5.2.5",
+    "@fontsource/jetbrains-mono": "^5.2.5",
+    "astro": "^5.7.0",
+    "preact": "^10.26.4"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "typescript": "^5.9.3"
+  }
+}

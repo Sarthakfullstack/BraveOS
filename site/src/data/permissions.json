@@ -1,0 +1,72 @@
+{
+  "version": "1.0.0",
+  "csp": "script-src 'self'; object-src 'self';",
+  "omniboxKeyword": "bos",
+  "paletteShortcut": "Alt+Shift+P",
+  "entries": [
+    {
+      "name": "storage",
+      "tier": "default",
+      "scope": "Default on install",
+      "prompt": "Granted silently on install; required to persist local state.",
+      "usage": "Stores profiles, shortcuts, tasks, scratchpads, website rules, and theme mode inside chrome.storage.local.",
+      "manifestLine": "manifest.json → \"permissions\": [\"storage\"]"
+    },
+    {
+      "name": "tabs",
+      "tier": "optional",
+      "scope": "Opt-in at runtime",
+      "prompt": "Allow BraveOS to read your open tab titles and URLs to search tabs, detect duplicates, and save sessions locally.",
+      "usage": "Used only when opening Smart Tabs, searching open tabs in Command Palette, or capturing a window session.",
+      "manifestLine": "manifest.json → \"optional_permissions\""
+    },
+    {
+      "name": "tabGroups",
+      "tier": "optional",
+      "scope": "Opt-in at runtime",
+      "prompt": "Allow BraveOS to organize tabs into native browser tab groups.",
+      "usage": "Groups open tabs by domain inside Smart Tabs using native Chrome/Brave tabGroups.",
+      "manifestLine": "manifest.json → \"optional_permissions\""
+    },
+    {
+      "name": "bookmarks",
+      "tier": "optional",
+      "scope": "Opt-in at runtime",
+      "prompt": "Allow BraveOS to read your bookmarks locally for quick access.",
+      "usage": "Powers the optional Bookmarks widget and Command Palette bookmark search mode.",
+      "manifestLine": "manifest.json → \"optional_permissions\""
+    },
+    {
+      "name": "history",
+      "tier": "optional",
+      "scope": "Opt-in at runtime",
+      "prompt": "Allow BraveOS to read recent browsing history locally for the Recent Activity widget.",
+      "usage": "Populates the optional Recent Activity widget on demand; disabled by default.",
+      "manifestLine": "manifest.json → \"optional_permissions\""
+    },
+    {
+      "name": "alarms",
+      "tier": "optional",
+      "scope": "Opt-in at runtime",
+      "prompt": "Allow BraveOS to schedule local alarms for your focus timer.",
+      "usage": "Keeps Pomodoro focus phases accurate across Manifest V3 service-worker suspension.",
+      "manifestLine": "manifest.json → \"optional_permissions\""
+    },
+    {
+      "name": "scripting",
+      "tier": "optional",
+      "scope": "Opt-in at runtime",
+      "prompt": "Allow BraveOS to inject your custom stylesheet into the specific site you enabled.",
+      "usage": "Injects validated static CSS via chrome.scripting.insertCSS—never runs arbitrary user JS.",
+      "manifestLine": "manifest.json → \"optional_permissions\""
+    },
+    {
+      "name": "https://*/* · http://*/*",
+      "tier": "host",
+      "scope": "Per-domain runtime request",
+      "prompt": "Scoped individually per domain when you enable a Per-Site CSS rule via chrome.permissions.request.",
+      "usage": "Never requested on install. Protected targets (brave://, chrome://, Web Store) are rejected in validator.ts.",
+      "manifestLine": "manifest.json → \"optional_host_permissions\""
+    }
+  ]
+}

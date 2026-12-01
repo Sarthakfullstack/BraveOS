@@ -1,0 +1,140 @@
+---
+import release from '../data/release.json';
+---
+
+<header class="site-header">
+  <div class="shell header-inner">
+    <a href="#specimen" class="brand" aria-label="BraveOS home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">BraveOS</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#specimen">Specimen</a>
+      <a href="#css-lab">CSS Lab</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#install">Install</a>
+    </nav>
+
+    <div class="header-actions">
+      <button
+        id="theme-toggle"
+        type="button"
+        class="btn btn-secondary btn-sm mono"
+        aria-label="Toggle Ink and Paper theme"
+        aria-pressed="false"
+      >
+        <span id="theme-toggle-label">Ink</span>
+      </button>
+      <a href={release.downloadUrl} class="btn btn-primary btn-sm">
+        Download {release.tag}
+      </a>
+    </div>
+  </div>
+</header>
+
+<script is:inline>
+  (function () {
+    const root = document.documentElement;
+    const btn = document.getElementById('theme-toggle');
+    const label = document.getElementById('theme-toggle-label');
+
+    function syncLabel(theme) {
+      if (!btn || !label) return;
+      const isPaper = theme === 'paper';
+      label.textContent = isPaper ? 'Paper' : 'Ink';
+      btn.setAttribute('aria-pressed', String(isPaper));
+    }
+
+    const current = root.getAttribute('data-theme') === 'paper' ? 'paper' : 'ink';
+    syncLabel(current);
+
+    if (btn) {
+      btn.addEventListener('click', function () {
+        const next = root.getAttribute('data-theme') === 'paper' ? 'ink' : 'paper';
+        root.setAttribute('data-theme', next);
+        try {
+          localStorage.setItem('braveos-site-theme', next);
+        } catch (e) {}
+        syncLabel(next);
+        window.dispatchEvent(new CustomEvent('braveos-theme-change', { detail: next }));
+      });
+    }
+  })();
+</script>
+
+<style>
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    height: 52px;
+    background-color: var(--bg-canvas);
+    border-bottom: 1px solid var(--border-rule);
+  }
+
+  .header-inner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: -0.01em;
+    flex-shrink: 0;
+  }
+
+  .brand-mark {
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+    border: 1.5px solid var(--ink-primary);
+    position: relative;
+    display: inline-block;
+  }
+
+  .brand-mark::after {
+    content: '';
+    position: absolute;
+    inset: 4px;
+    border-radius: 1px;
+    background-color: var(--ink-primary);
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    font-size: 14px;
+    color: var(--ink-secondary);
+  }
+
+  .nav-links a {
+    padding: 4px 2px;
+    transition: color var(--t-fast) var(--ease-ui);
+  }
+
+  .nav-links a:hover {
+    color: var(--ink-primary);
+  }
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 720px) {
+    .nav-links {
+      display: none;
+    }
+  }
+</style>

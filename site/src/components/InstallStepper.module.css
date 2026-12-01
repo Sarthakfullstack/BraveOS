@@ -1,0 +1,157 @@
+.installerBox {
+  border: 1px solid var(--border-rule);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-surface);
+  overflow: hidden;
+}
+
+.browserTabs {
+  display: flex;
+  border-bottom: 1px solid var(--border-rule);
+  background-color: var(--bg-control);
+  overflow-x: auto;
+}
+
+.browserTab {
+  padding: 12px 20px;
+  border-right: 1px solid var(--border-rule);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  white-space: nowrap;
+}
+
+.browserTab:hover {
+  color: var(--ink-primary);
+}
+
+.browserTabActive {
+  background-color: var(--bg-surface);
+  color: var(--ink-primary);
+}
+
+.stepsGrid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.step {
+  padding: 24px;
+  border-right: 1px solid var(--border-rule);
+  border-bottom: 1px solid var(--border-rule);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.step:nth-child(2n) {
+  border-right: none;
+}
+
+.step:nth-child(n + 3) {
+  border-bottom: none;
+}
+
+.stepIndex {
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+.stepTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.stepDesc {
+  font-size: 14px;
+  color: var(--ink-secondary);
+  line-height: 1.55;
+  max-width: 56ch;
+}
+
+.stepDesc code {
+  font-size: 12.5px;
+  padding: 1px 5px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--border-rule);
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+}
+
+.stepLink {
+  color: var(--ink-primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.codeBar {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  border: 1px solid var(--border-rule);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-canvas);
+  font-size: 12px;
+  color: var(--ink-primary);
+  overflow-x: auto;
+}
+
+.copyBtn {
+  padding: 3px 9px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--border-rule);
+  background-color: var(--bg-control);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-primary);
+  flex-shrink: 0;
+}
+
+.copyBtn:hover {
+  border-color: var(--border-active);
+}
+
+.sourceWrap {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sourceBlock {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid var(--border-rule);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-canvas);
+  overflow-x: auto;
+}
+
+.sourceBlock pre {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-primary);
+}
+
+@media (max-width: 760px) {
+  .stepsGrid {
+    grid-template-columns: 1fr;
+  }
+  .step {
+    border-right: none;
+  }
+  .step:nth-child(n + 3) {
+    border-bottom: 1px solid var(--border-rule);
+  }
+  .step:last-child {
+    border-bottom: none;
+  }
+}

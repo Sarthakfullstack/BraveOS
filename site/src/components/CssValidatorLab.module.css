@@ -1,0 +1,224 @@
+.labFrame {
+  border: 1px solid var(--border-rule);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-surface);
+  overflow: hidden;
+}
+
+.presetTabs {
+  display: flex;
+  border-bottom: 1px solid var(--border-rule);
+  background-color: var(--bg-control);
+  overflow-x: auto;
+}
+
+.presetTab {
+  flex: 1;
+  min-width: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 12px 16px;
+  border-right: 1px solid var(--border-rule);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  transition:
+    background-color var(--t-fast) var(--ease-ui),
+    color var(--t-fast) var(--ease-ui);
+}
+
+.presetTab:last-child {
+  border-right: none;
+}
+
+.presetTab:hover {
+  color: var(--ink-primary);
+}
+
+.presetTabActive {
+  background-color: var(--bg-surface);
+  color: var(--ink-primary);
+}
+
+.domainTag {
+  font-size: 11.5px;
+  color: var(--ink-muted);
+  font-weight: 400;
+}
+
+.splitGrid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+}
+
+.captureCol {
+  padding: 20px;
+  border-right: 1px solid var(--border-rule);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.validatorCol {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.colTopBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.colLabel {
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+.binarySwitch {
+  display: inline-flex;
+  padding: 2px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--border-rule);
+  background-color: var(--bg-control);
+}
+
+.switchBtn {
+  padding: 4px 10px;
+  border-radius: var(--radius-control);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+
+.switchBtnActive {
+  background-color: var(--ink-primary);
+  color: var(--ink-inverse);
+}
+
+.captureViewport {
+  border: 1px solid var(--border-rule);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-canvas);
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+}
+
+.captureImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.captureMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.captureDesc {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  line-height: 1.5;
+}
+
+.specMeta {
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+.resetBtn {
+  font-size: 12px;
+  color: var(--ink-secondary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.resetBtn:hover {
+  color: var(--ink-primary);
+}
+
+.cssEditor {
+  width: 100%;
+  min-height: 210px;
+  padding: 12px;
+  border: 1px solid var(--border-rule);
+  border-radius: var(--radius-control);
+  background-color: var(--bg-canvas);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--ink-primary);
+  resize: vertical;
+}
+
+.attackRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.attackBtn {
+  padding: 5px 10px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--border-rule);
+  background-color: var(--bg-control);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-secondary);
+}
+
+.attackBtn:hover {
+  border-color: var(--border-active);
+  color: var(--ink-primary);
+}
+
+.verdictBox {
+  padding: 12px 14px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--border-rule);
+  background-color: var(--bg-canvas);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.verdictPass {
+  border-color: var(--signal-pass);
+  background-color: var(--signal-pass-bg);
+  color: var(--ink-primary);
+}
+
+.verdictFail {
+  border-color: var(--signal-fail);
+  background-color: var(--signal-fail-bg);
+  color: var(--ink-primary);
+}
+
+.errorList {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.errorItem {
+  font-size: 13px;
+  color: var(--ink-primary);
+}
+
+@media (max-width: 900px) {
+  .splitGrid {
+    grid-template-columns: 1fr;
+  }
+  .captureCol {
+    border-right: none;
+    border-bottom: 1px solid var(--border-rule);
+  }
+}

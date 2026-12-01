@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "zipFilename": "braveos-1.0.0-chrome.zip",
+  "zipBytes": 201164,
+  "zipSizeKb": "201.2 KB",
+  "sha256": "25041879a2899324961b175785970b01fcadfaafc66cb7917ff22c9c2ebc3c31",
+  "repoUrl": "https://github.com/Sarthakfullstack/BraveOS",
+  "releaseUrl": "https://github.com/Sarthakfullstack/BraveOS/releases/tag/v1.0.0",
+  "downloadUrl": "https://github.com/Sarthakfullstack/BraveOS/releases/download/v1.0.0/braveos-1.0.0-chrome.zip",
+  "videoMp4Url": "https://github.com/Sarthakfullstack/BraveOS/releases/download/v1.0.0/braveos-launch.mp4",
+  "manifestUrl": "https://github.com/Sarthakfullstack/BraveOS/blob/main/wxt.config.ts",
+  "donateUrl": "https://buymeachai.ezee.li/Sarthakbroke",
+  "initialChunkKb": "47.2 KB",
+  "testCount": "47/47",
+  "testFiles": 14,
+  "schemaVersion": 4
+}

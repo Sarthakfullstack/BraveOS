@@ -1,0 +1,100 @@
+---
+const specs = [
+  {
+    module: 'Search Router & Omnibox (bos)',
+    constraint: 'External suggestions OFF by default',
+    mechanism:
+      'Routes inline prefixes (yt, gh, wiki, ddg, brave, bing, g) from the new tab or Chromium address bar via the bos keyword. Queries leave your device only after you submit.',
+  },
+  {
+    module: 'Zero-Injection Command Palette',
+    constraint: 'Zero <all_urls> script injection',
+    mechanism:
+      'Fuzzy-searches 11 command categories with Ctrl+K on BraveOS Home, or Alt+Shift+P anywhere else by opening an extension-owned palette.html window instead of injecting into external pages.',
+  },
+  {
+    module: 'Smart Tabs & Portable Sessions',
+    constraint: 'Manual confirmation on close & restore',
+    mechanism:
+      'Flags duplicate tabs via conservative URL normalization, groups tabs with native chrome.tabGroups, and exports or imports named window sessions as validated JSON.',
+  },
+  {
+    module: 'MV3-Resilient Productivity',
+    constraint: 'Survives service-worker suspension',
+    mechanism:
+      'Calculates Pomodoro focus timers from persisted wall-clock timestamps backed by chrome.alarms, paired with workspace-scoped tasks and autosaving local scratchpads.',
+  },
+];
+---
+
+<section id="architecture" class="section">
+  <div class="shell">
+    <div class="section-header">
+      <h2 class="section-title">Built around Manifest V3 constraints</h2>
+      <p class="section-copy">
+        Each subsystem is engineered for Chromium’s ephemeral service-worker model and strict
+        content security policy—no persistent background polling, no remote fonts, and no silent page injection.
+      </p>
+    </div>
+
+    <div class="ledger" role="list">
+      {specs.map((item) => (
+        <div class="ledger-row" role="listitem">
+          <div class="ledger-left">
+            <h3 class="ledger-module">{item.module}</h3>
+            <p class="ledger-constraint mono">{item.constraint}</p>
+          </div>
+          <p class="ledger-mechanism">{item.mechanism}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .ledger {
+    border-top: 1px solid var(--border-rule);
+  }
+
+  .ledger-row {
+    display: grid;
+    grid-template-columns: minmax(240px, 0.9fr) minmax(0, 1.4fr);
+    gap: 32px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--border-rule);
+    align-items: start;
+  }
+
+  .ledger-left {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .ledger-module {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--ink-primary);
+    line-height: 1.35;
+  }
+
+  .ledger-constraint {
+    font-size: 12.5px;
+    color: var(--ink-muted);
+  }
+
+  .ledger-mechanism {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--ink-secondary);
+    max-width: 66ch;
+  }
+
+  @media (max-width: 820px) {
+    .ledger-row {
+      grid-template-columns: 1fr;
+      gap: 10px;
+      padding: 20px 0;
+    }
+  }
+</style>

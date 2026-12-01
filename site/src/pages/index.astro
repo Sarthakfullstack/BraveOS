@@ -1,0 +1,68 @@
+---
+import '@fontsource/ibm-plex-sans/latin-400.css';
+import '@fontsource/ibm-plex-sans/latin-500.css';
+import '@fontsource/ibm-plex-sans/latin-600.css';
+import '@fontsource/jetbrains-mono/latin-400.css';
+import '@fontsource/jetbrains-mono/latin-500.css';
+
+import '../styles/tokens.css';
+import '../styles/base.css';
+import '../styles/layout.css';
+
+import Header from '../components/Header.astro';
+import { HeroSpecimen } from '../components/HeroSpecimen';
+import { CssValidatorLab } from '../components/CssValidatorLab';
+import ArchitectureLedger from '../components/ArchitectureLedger.astro';
+import PermissionMatrix from '../components/PermissionMatrix.astro';
+import { InstallStepper } from '../components/InstallStepper';
+import ReleaseManifest from '../components/ReleaseManifest.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<!doctype html>
+<html lang="en" data-theme="ink">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BraveOS — A quiet new tab and workspace for Chromium</title>
+    <meta
+      name="description"
+      content="Local-first Manifest V3 new tab, command palette, search router, smart tab manager, and per-site CSS rules with one default permission (storage) and zero telemetry."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="BraveOS v1.0.0 — A quiet new tab and workspace for Chromium" />
+    <meta
+      property="og:description"
+      content="Local-first storage, one default permission, and zero external requests. Built for Brave, Chrome, Edge, Arc, and Vivaldi."
+    />
+    <meta property="og:image" content="/og-card.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script is:inline>
+      (function () {
+        try {
+          const saved = localStorage.getItem('braveos-site-theme');
+          if (saved === 'paper' || saved === 'ink') {
+            document.documentElement.setAttribute('data-theme', saved);
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+            document.documentElement.setAttribute('data-theme', 'paper');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <Header />
+    <main>
+      <HeroSpecimen client:load />
+      <CssValidatorLab client:visible />
+      <ArchitectureLedger />
+      <PermissionMatrix />
+      <InstallStepper client:visible />
+      <ReleaseManifest />
+    </main>
+    <Footer />
+  </body>
+</html>
